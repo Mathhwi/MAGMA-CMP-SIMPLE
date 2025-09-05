@@ -1,0 +1,34 @@
+# 불필요한 파일들 제외
+build_vectordb.py
+Magma Hankbook.pdf
+
+# Node.js
+node_modules/
+build/
+*.log
+npm-debug.log*
+.npm
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
